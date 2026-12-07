@@ -1,0 +1,29 @@
+name: SplashDemo
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  SplashDemo:
+    type: application
+    platform: iOS
+    sources: [SplashDemo]
+    info:
+      path: SplashDemo/Info.plist
+      properties:
+        CFBundleDisplayName: SplashDemo
+        # Статичный системный Launch Screen: фон и логотип по центру.
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+          UIImageName: LaunchLogo
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        CFBundleURLTypes:
+          - CFBundleURLName: com.example.SplashDemo
+            CFBundleURLSchemes: [myapp]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.SplashDemo
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        # Иконка приложения в демо не входит.
+        ASSETCATALOG_COMPILER_APPICON_NAME: ""
