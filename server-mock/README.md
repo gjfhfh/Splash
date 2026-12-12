@@ -3,11 +3,13 @@
 Тестовый "сервер" для демо загружаемого сплеша. Приложение читает `splash/config.json`.
 
 ```json
-{ "type": "image", "url": "https://raw.githubusercontent.com/gjfhfh/Splash/main/server-mock/splash/newyear.png" }
+{ "type": "image", "url": "https://raw.githubusercontent.com/gjfhfh/Splash/main/server-mock/splash/newyear.png", "icon": "Blue" }
 ```
 
 - `type`: `image` или `video`.
 - `url`: ссылка на ассет (только HTTPS). `null` или нет поля: кастомный сплеш выключен.
+
+- `icon`: `Blue`, `Green`, `Red`. `null` или нет поля: стандартная иконка. Другое значение ничего не меняет.
 
 Ассеты: `splash/newyear.png`, `splash/spring.png`, `splash/intro.mp4` (для него `type: "video"`).
 
